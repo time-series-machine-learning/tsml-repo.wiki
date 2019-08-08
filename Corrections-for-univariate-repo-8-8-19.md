@@ -5,4 +5,6 @@
 # Chinatown:
      value -1 replaced with "missing"
      arff and ts updated
-
+# PLAID:
+     comments changed to give correct meaning to class values
+     final value of 0 on 2/3 cases removed as believed to be a formatting artifact. 
