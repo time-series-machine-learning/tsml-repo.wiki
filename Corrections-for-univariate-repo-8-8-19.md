@@ -3,7 +3,7 @@
      value -1 replaced with "missing"
      arff and ts updated
 # Chinatown:
-     value -1 replaced with "missing"
+     two cases from test set each with a single missing value removed
      arff and ts updated
 # PLAID:
      comments changed to give correct meaning to class values
